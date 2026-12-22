@@ -48,7 +48,7 @@
     "url": "https://github.com/ltoinel"
   },
   "bugs": {
-    "url": "https://github.com/ltoinel/node-red-freebox/issues"
+    "url": "https://github.com/DomoGeeek/node-red-contrib-freebox/issues"
   },
   "bundleDependencies": false,
   "dependencies": {
@@ -57,7 +57,7 @@
   },
   "deprecated": false,
   "description": "A Node-Red plugin that exchange with Freebox API",
-  "homepage": "https://github.com/ltoinel/node-red-freebox#readme",
+  "homepage": "https://github.com/DomoGeeek/node-red-contrib-freebox#readme",
   "keywords": [
     "node-red"
   ],
@@ -70,7 +70,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ltoinel/node-red-freebox.git"
+    "url": "git+https://github.com/DomoGeeek/node-red-contrib-freebox.git"
   },
   "publishConfig": { 
      "registry": "https://npm.pkg.github.com/" 
